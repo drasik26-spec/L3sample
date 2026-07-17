@@ -1,0 +1,90 @@
+body{
+    font-family:Verdana, sans-serif;
+    background:#f2f2f2;
+}
+
+#container{
+    width:900px;
+    margin:auto;
+    border:2px solid gray;
+    background:white;
+}
+
+#topbar{
+    padding:15px;
+    border-bottom:1px solid gray;
+    overflow:hidden;
+}
+
+.logo{
+    float:left;
+    width:90px;
+}
+
+#menu{
+    float:right;
+    margin-top:20px;
+}
+
+#menu a{
+    text-decoration:none;
+    color:black;
+    border:1px solid gray;
+    padding:5px 10px;
+    margin-left:5px;
+    font-size:12px;
+}
+
+#banner{
+    text-align:center;
+    padding:10px;
+    border-bottom:1px solid gray;
+}
+
+h2{
+    padding:15px;
+}
+
+.card{
+    width:390px;
+    background:#efefef;
+    float:left;
+    margin:15px;
+    padding:10px;
+    overflow:hidden;
+}
+
+.card img{
+    float:left;
+    width:90px;
+    height:90px;
+    margin-right:10px;
+}
+
+.info h3{
+    margin:0;
+    color:#1b5faa;
+}
+
+.info p{
+    font-size:12px;
+}
+
+#footer{
+    clear:both;
+    border-top:1px solid gray;
+    overflow:hidden;
+}
+
+.foot{
+    float:left;
+    width:200px;
+    padding:15px;
+    box-sizing:border-box;
+    min-height:170px;
+    border-right:1px solid gray;
+}
+
+.foot:last-child{
+    border-right:none;
+}
